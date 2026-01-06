@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base{
+    body {
+        font-family: "Poppins", sans-serif;
+    }
+}
+
+/* ==== Scroll halus untuk semua anchor link ==== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==== Scrollbar keren menyatu tema ==== */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a; /* slate-900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #06b6d4, #8b5cf6); /* cyan → purple */
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #22d3ee, #a855f7);
+}
+
+/* ==== Scrollbar Firefox ==== */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #06b6d4 #0f172a;
+}
